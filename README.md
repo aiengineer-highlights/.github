@@ -1,6 +1,6 @@
 # AI Engineer (`.github`)
 
-Organization profile and brand assets for [AI Engineer](https://github.com/zoronoa-zoro).
+Organization profile and brand assets for [AI Engineer](https://github.com/aiengineer-highlights/.github).
 
 - **Profile README:** [`profile/README.md`](./profile/README.md)
 - **Hero Banner:** [`assets/hero-banner.png`](./assets/hero-banner.png)
